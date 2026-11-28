@@ -479,9 +479,18 @@ body.inner-page .file-icon.ppt:hover { background:#e8f0ec; }
 /* Self-contained resource glyphs with distinct colours for each format. */
 .inner-page .container a.resource-icon{display:inline-flex!important;align-items:center;justify-content:center;width:25px;height:25px;margin:0 4px;text-decoration:none!important;vertical-align:middle;transition:transform .18s ease,filter .18s ease}
 .inner-page .container a.resource-icon .resource-svg{display:block;width:23px;height:23px;overflow:visible}
-.inner-page .container a.resource-icon[title="PDF"]{color:#c6534a!important}
-.inner-page .container a.resource-icon[title="PowerPoint"]{color:#d17a32!important}
-.inner-page .container a.resource-icon[title="Video"]{color:#3c8b83!important}
+/* Set colour on both the link and SVG itself so inherited currentColor is reliable. */
+.inner-page .container a.resource-icon[title="PDF"],
+.inner-page .container a.resource-icon[title="PDF"] .resource-svg{color:#c6534a!important}
+.inner-page .container a.resource-icon[title="PowerPoint"],
+.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg{color:#d17a32!important}
+.inner-page .container a.resource-icon[title="Video"],
+.inner-page .container a.resource-icon[title="Video"] .resource-svg{color:#3c8b83!important}
+.inner-page .container a.resource-icon[title="PDF"] .resource-svg [stroke="currentColor"],
+.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg [stroke="currentColor"],
+.inner-page .container a.resource-icon[title="Video"] .resource-svg [stroke="currentColor"]{stroke:currentColor!important}
+.inner-page .container a.resource-icon[title="PDF"] .resource-svg text{fill:currentColor!important}
+.inner-page .container a.resource-icon[title="Video"] .resource-svg path[fill="currentColor"]{fill:currentColor!important}
 .inner-page .container a.resource-icon:hover{transform:translateY(-2px);filter:brightness(.88)}
 
 
