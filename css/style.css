@@ -491,6 +491,20 @@ body.inner-page .file-icon.ppt:hover { background:#e8f0ec; }
 .inner-page .container a.resource-icon[title="Video"] .resource-svg [stroke="currentColor"]{stroke:currentColor!important}
 .inner-page .container a.resource-icon[title="PDF"] .resource-svg text{fill:currentColor!important}
 .inner-page .container a.resource-icon[title="Video"] .resource-svg path[fill="currentColor"]{fill:currentColor!important}
+/* The inner-page reset above applies !important black to every descendant.
+   Set the SVG geometry directly so resource icons keep their own colours. */
+body.inner-page .container a.resource-icon[title="PDF"] .resource-svg,
+body.inner-page .container a.resource-icon[title="PDF"] .resource-svg *{color:#c6534a!important}
+body.inner-page .container a.resource-icon[title="PDF"] .resource-svg path{stroke:#c6534a!important}
+body.inner-page .container a.resource-icon[title="PDF"] .resource-svg text{fill:#c6534a!important;stroke:none!important}
+body.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg,
+body.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg *{color:#d17a32!important}
+body.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg path,
+body.inner-page .container a.resource-icon[title="PowerPoint"] .resource-svg rect{stroke:#d17a32!important}
+body.inner-page .container a.resource-icon[title="Video"] .resource-svg,
+body.inner-page .container a.resource-icon[title="Video"] .resource-svg *{color:#3c8b83!important}
+body.inner-page .container a.resource-icon[title="Video"] .resource-svg circle{stroke:#3c8b83!important}
+body.inner-page .container a.resource-icon[title="Video"] .resource-svg path{fill:#3c8b83!important;stroke:none!important}
 .inner-page .container a.resource-icon:hover{transform:translateY(-2px);filter:brightness(.88)}
 
 
